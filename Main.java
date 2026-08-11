@@ -2,8 +2,8 @@ import java.util.Scanner;
 
 public class Main {
 
-    public static int fact(int num){
-        int temp = 1;
+    public static long fact(int num){
+        long temp = 1;
         for(int i=1; i<=num; i++){
             temp = temp * i;
         }
@@ -14,10 +14,10 @@ public class Main {
         int n = sc.nextInt();
         int r = sc.nextInt();
 
-        int nfact = fact(n);
-        int nmrfact = fact(n-r);
+        // int nfact = fact(n);
+        // int nmrfact = fact(n-r);
 
-        int result = nfact/nmrfact;
+        long result = fact(n)/fact(n-r);
 
         System.out.println(result);
         sc.close();
